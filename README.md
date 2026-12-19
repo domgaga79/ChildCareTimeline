@@ -26,6 +26,34 @@ Acesse `http://localhost:8000`.
 - Importação com opção de substituir tudo ou adicionar registros e locais novos
 - Persistência local e uso offline
 
+## Galeria de telas
+
+Capturas reais da aplicação executada em ambiente de homologação, com registros inteiramente fictícios. Nenhum dado pessoal ou histórico real foi utilizado.
+
+### Cadastro de transições
+
+![Cadastro de uma nova transição](docs/screenshots/01-nova-transicao.png)
+
+### Relatório de tempo total
+
+![Relatório de permanência com duração e percentuais por ambiente](docs/screenshots/02-relatorio-tempo.png)
+
+### Relatório de noites
+
+![Relatório de permanência com a opção Contar apenas noites ativada](docs/screenshots/03-relatorio-noites.png)
+
+### Histórico completo
+
+![Histórico de transições com datas, horários e observações fictícias](docs/screenshots/04-historico.png)
+
+### Gerenciamento de locais
+
+![Gerenciamento dos locais personalizáveis](docs/screenshots/05-locais.png)
+
+### Backup e exportação
+
+![Opções de backup JSON, restauração e exportação CSV](docs/screenshots/06-backup-exportacao.png)
+
 ## Dados e privacidade
 Os registros ficam somente no armazenamento local do navegador/dispositivo, na chave `tempo-por-ambiente.events.v1`. Não há login, contas, nem sincronização entre dispositivos. Faça backups regulares antes de limpar os dados do navegador ou trocar de aparelho.
 
