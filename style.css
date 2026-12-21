@@ -118,3 +118,9 @@ button:hover { background: #315675; }
   .location-actions button { flex:1; }
   .location-add-row { grid-template-columns:1fr; }
 }
+
+/* BACURI-SCROLLBAR-V1 */
+@media screen {
+ html { overflow-y: scroll; }
+ @supports (scrollbar-gutter: stable) { html { overflow-y: auto; scrollbar-gutter: stable; } }
+}
