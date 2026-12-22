@@ -2,6 +2,8 @@
 
 PWA offline-first para registrar transições entre locais personalizáveis e calcular a duração e as noites de permanência em cada um.
 
+[Abrir Tempo por ambiente](https://childcaretimeline.bacuridigital.com/) · Para experimentar, use dados fictícios. Os registros ficam no navegador.
+
 ## Tecnologias
 - HTML, CSS e JavaScript sem frameworks
 - `localStorage` para persistência local
